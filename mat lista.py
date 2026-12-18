@@ -1,2 +1,2 @@
-maträtter = ["Tacos", "Pannkakor", "Köttbullar"]
+maträtter = ["Tacos", "Pannkakor", "Köttbullar", "pizza"]
 print(maträtter)
